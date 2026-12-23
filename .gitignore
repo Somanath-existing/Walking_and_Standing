@@ -1,0 +1,9 @@
+/.venv/
+/.venv310/
+/Dataset/
+/dataset/
+/model/
+/yolo11n.pt
+/output/*.mp4
+__pycache__/
+*.py[cod]
